@@ -36,17 +36,17 @@ Construir un servidor de IA local que:
 
 El documento completo, con comandos, verificaciones y criterios de aceptación por fase, está en:
 
-**[`Plan_de_implementacion_de_un_servidor_de_IA_local.md`](Plan_de_implementacion_de_un_servidor_de_IA_local.md)**
+**[`referencias/Plan_de_implementacion_de_un_servidor_de_IA_local.md`](referencias/Plan_de_implementacion_de_un_servidor_de_IA_local.md)**
 
 ## Arquitectura
 
-![Arquitectura general del servidor de IA](media/image1.png)
+![Arquitectura general del servidor de IA](referencias/media/image1.png)
 
 La laptop ejecuta Ollama (solo en `127.0.0.1:11434`) y FastAPI. La Raspberry Pi actúa como puerta de entrada HTTPS y sirve los archivos estáticos de la interfaz desde un contenedor Nginx.
 
 ### Publicación externa
 
-![Publicación externa mediante Raspberry Pi y Nginx Proxy Manager](media/image2.png)
+![Publicación externa mediante Raspberry Pi y Nginx Proxy Manager](referencias/media/image2.png)
 
 | Servicio | Dominio de ejemplo | Destino en NPM |
 |---|---|---|
@@ -131,11 +131,16 @@ Principios que el plan exige mantener:
 
 ```text
 .
+├── LEEME.md
 ├── README.md
-├── Plan_de_implementacion_de_un_servidor_de_IA_local.md
-└── media/
-    ├── image1.png
-    └── image2.png
+├── entradas/
+├── referencias/
+│   ├── Plan_de_implementacion_de_un_servidor_de_IA_local.md
+│   └── media/
+│       ├── image1.png
+│       └── image2.png
+└── salidas/
+    └── Datos_y_notas_del_proyecto.md
 ```
 
 Cuando comience la implementación se añadirán `backend/`, `frontend/`, `data/` y `docs/`, según la estructura propuesta en la sección 6.2 del plan.
