@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Local - Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Historial</h2>
+                <button id="newChatBtn">+ Nuevo Chat</button>
+            </div>
+            <div id="chatHistory" class="history-list">
+                <!-- Los chats se cargarán aquí dinámicamente -->
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <header>
+                <div class="header-content">
+                    <div class="logo-area">
+                        <h1>IA Local</h1>
+                        <div id="status" class="status-badge">Desconectado</div>
+                    </div>
+                    <div class="controls">
+                        <select id="modelSelect">
+                            <option>Cargando modelos...</option>
+                        </select>
+                    </div>
+                </div>
+            </header>
+
+            <main id="chatArea">
+                <div class="welcome-message">
+                    <h2>¿En qué puedo ayudarte hoy?</h2>
+                    <p>Selecciona un modelo y comienza a chatear.</p>
+                </div>
+                <div id="messages">
+                    <div class="message assistant">
+                        Hola, soy tu asistente de IA. He analizado tu codebase y estoy listo para ayudarte. ¿En qué puedo trabajar hoy?
+                    </div>
+                    <div class="message user">
+                        Analiza la estructura de mi proyecto y dime qué mejorar.
+                    </div>
+                    <div class="message assistant">
+                        He revisado la estructura. Tu organización es sólida. Como mejora, sugeriría centralizar los estilos en variables CSS (lo cual ya hemos empezado a hacer) y separar los componentes del frontend para mejorar la mantenibilidad.
+                    </div>
+                </div>
+            </main>
+
+            <footer>
+                <div class="input-container">
+                    <input type="text" id="userInput" placeholder="Escribe tu mensaje aquí..." autocomplete="off">
+                    <div class="button-group">
+                        <button id="stopBtn" title="Detener" disabled>
+                            <svg width="16" height="16" viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" fill="currentColor"/></svg>
+                        </button>
+                        <button id="sendBtn" title="Enviar">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
